@@ -1,23 +1,23 @@
 # Nomad
 
-Архив личной визитки Никиты Шиховцева (`elecktro1337`) из версии 2021 года. На странице собраны профиль, интересы, проекты и хронология. В самом архиве есть записи за начало 2022 года.
+An archive of Nikita Shikhovtsev's (`elecktro1337`) personal website from 2021. The page collects a profile, interests, projects, and a timeline. The archive also contains entries from early 2022.
 
-## Скриншот
+## Screenshot
 
-![Статическая версия Nomad с профилем, интересами и проектами](docs/screenshot.png)
+![Static version of Nomad showing the profile, interests, and projects](docs/screenshot.png)
 
-[Исторический снимок Nomad из версии мая 2021 года](https://elecktro1337.me/ru/versions/2021/nomad).
+[Historical screenshot of the May 2021 version of Nomad](https://elecktro1337.me/en/versions/2021/nomad).
 
-## Просмотр
+## Preview
 
-Откройте `index.html` в браузере или запустите любой статический сервер из корня репозитория.
+Open `index.html` in a browser or run a static file server from the repository root.
 
 ```bash
 python -m http.server 8000
 ```
 
-Страница будет доступна по адресу `http://localhost:8000`. Иконки Font Awesome 5.7.1 загружаются с внешнего CDN.
+Visit `http://localhost:8000`. The page loads Font Awesome 5.7.1 icons from an external CDN.
 
-## Публичная копия
+## Public archive
 
-Сохранены исходная HTML-вёрстка, CSS и доступные для публикации изображения. PHP использовался для маршрутизации и получения статистики WakaTime. Публичная копия открывается как статическая страница. Из неё убраны личные идентификаторы, прямые контакты, приватное приглашение, фотографии друзей, данные WakaTime и отдельные чувствительные пункты хронологии. У опубликованных фотографий удалены метаданные.
+The static archive preserves the original HTML layout, CSS, and images cleared for publication. The original site used PHP for routing and retrieving WakaTime statistics. The public copy omits personal identifiers, direct contact details, a private invitation link, photos of friends, WakaTime data, and some sensitive timeline entries. Image metadata was removed from the published photos.
